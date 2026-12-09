@@ -1,0 +1,922 @@
+SAMPLE RUN - Noah's Ark Inventory Application (Program #10, 10B Update)
+=======================================================================
+- Sample output from running the program. Inputs typed during the run
+  appear after each prompt.
+- Session 1 (Normal): Starts at month 0, shows births at months 6 (fish),
+  9 (birds), and 12 (mammals and fish), checks inventory at month 12, and
+  then saves and quits.
+- Session 2 (Resumed): Reloads the same month 12 voyage and plays through
+  month 36 showing random events, treating sick animals, half rations, hitting
+  the 50-animal cap, releasing a shark, deaths from illness and an accident,
+  and the win screen.
+- Results are randomized each run.
+=======================================================================
+
+=== The Noah's Ark Inventory Application ===
+Keep every species able to breed for 36 months. The ark holds at most 50 animals.
+
+Choose a difficulty:
+1 - Easy (more food and medicine, less illness)
+2 - Normal
+3 - Hard (less food and medicine, more illness)
+Enter your choice: 2
+One female and one male of every species walk aboard.
+
+Animals: 12/50, 0 sick | Food: 550, 48 eaten a month on full rations | Medicine: 5
+You have been on the ark for 0 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 2
+Animal #1: I am a female cat, 0 months old
+Animal #2: I am a male cat, 0 months old
+Animal #3: I am a female dog, 0 months old
+Animal #4: I am a male dog, 0 months old
+Animal #5: I am a female goldfish, 0 months old
+Animal #6: I am a male goldfish, 0 months old
+Animal #7: I am a female shark, 0 months old
+Animal #8: I am a male shark, 0 months old
+Animal #9: I am a female eagle, 0 months old
+Animal #10: I am a male eagle, 0 months old
+Animal #11: I am a female parakeet, 0 months old
+Animal #12: I am a male parakeet, 0 months old
+12 animals aboard. Females/males: cat 1/1, dog 1/1, goldfish 1/1, shark 1/1, eagle 1/1, parakeet 1/1
+
+Animals: 12/50, 0 sick | Food: 550, 48 eaten a month on full rations | Medicine: 5
+You have been on the ark for 0 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 1 ---
+Storm! The crew gathered half the usual food and illness spread.
+Food: 40 gathered, 48 eaten, 542 left.
+Fell ill: male dog.
+
+Animals: 12/50, 1 sick | Food: 542, 48 eaten a month on full rations | Medicine: 5
+You have been on the ark for 1 month. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 4
+Animal #4: I am a male dog, 1 month old
+Medicine left: 5
+Animal # to treat (0 to cancel): 4
+The male dog is cured.
+
+Animals: 12/50, 0 sick | Food: 542, 48 eaten a month on full rations | Medicine: 4
+You have been on the ark for 1 month. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 2 ---
+Food: 98 gathered, 48 eaten, 592 left.
+
+Animals: 12/50, 0 sick | Food: 592, 48 eaten a month on full rations | Medicine: 4
+You have been on the ark for 2 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 3 ---
+Food: 74 gathered, 48 eaten, 618 left.
+
+Animals: 12/50, 0 sick | Food: 618, 48 eaten a month on full rations | Medicine: 4
+You have been on the ark for 3 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 4 ---
+Food: 98 gathered, 48 eaten, 668 left.
+
+Animals: 12/50, 0 sick | Food: 668, 48 eaten a month on full rations | Medicine: 4
+You have been on the ark for 4 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 5 ---
+Food: 96 gathered, 48 eaten, 716 left.
+
+Animals: 12/50, 0 sick | Food: 716, 48 eaten a month on full rations | Medicine: 4
+You have been on the ark for 5 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 6 ---
+Food: 73 gathered, 48 eaten, 741 left.
+Born: male shark, female goldfish.
+
+Animals: 14/50, 0 sick | Food: 741, 56 eaten a month on full rations | Medicine: 4
+You have been on the ark for 6 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 7 ---
+Rain spoiled 103 food.
+Food: 96 gathered, 56 eaten, 678 left.
+
+Animals: 14/50, 0 sick | Food: 678, 56 eaten a month on full rations | Medicine: 4
+You have been on the ark for 7 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 8 ---
+Food: 89 gathered, 56 eaten, 711 left.
+
+Animals: 14/50, 0 sick | Food: 711, 56 eaten a month on full rations | Medicine: 4
+You have been on the ark for 8 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 9 ---
+Food: 82 gathered, 56 eaten, 737 left.
+Born: male parakeet, male eagle.
+
+Animals: 16/50, 0 sick | Food: 737, 62 eaten a month on full rations | Medicine: 4
+You have been on the ark for 9 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 10 ---
+Food: 73 gathered, 62 eaten, 748 left.
+
+Animals: 16/50, 0 sick | Food: 748, 62 eaten a month on full rations | Medicine: 4
+You have been on the ark for 10 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 11 ---
+Food: 70 gathered, 62 eaten, 756 left.
+
+Animals: 16/50, 0 sick | Food: 756, 62 eaten a month on full rations | Medicine: 4
+You have been on the ark for 11 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 12 ---
+Food: 72 gathered, 62 eaten, 766 left.
+Born: female goldfish, female cat, male goldfish, female shark, female dog.
+
+Animals: 21/50, 0 sick | Food: 766, 82 eaten a month on full rations | Medicine: 4
+You have been on the ark for 12 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 2
+Animal #1: I am a female cat, 12 months old
+Animal #2: I am a male cat, 12 months old
+Animal #3: I am a female cat, 0 months old
+Animal #4: I am a female dog, 12 months old
+Animal #5: I am a male dog, 12 months old
+Animal #6: I am a female dog, 0 months old
+Animal #7: I am a female goldfish, 12 months old
+Animal #8: I am a male goldfish, 12 months old
+Animal #9: I am a female goldfish, 6 months old
+Animal #10: I am a female goldfish, 0 months old
+Animal #11: I am a male goldfish, 0 months old
+Animal #12: I am a female shark, 12 months old
+Animal #13: I am a male shark, 12 months old
+Animal #14: I am a male shark, 6 months old
+Animal #15: I am a female shark, 0 months old
+Animal #16: I am a female eagle, 12 months old
+Animal #17: I am a male eagle, 12 months old
+Animal #18: I am a male eagle, 3 months old
+Animal #19: I am a female parakeet, 12 months old
+Animal #20: I am a male parakeet, 12 months old
+Animal #21: I am a male parakeet, 3 months old
+21 animals aboard. Females/males: cat 2/1, dog 2/1, goldfish 3/2, shark 2/2, eagle 1/2, parakeet 1/2
+
+Animals: 21/50, 0 sick | Food: 766, 82 eaten a month on full rations | Medicine: 4
+You have been on the ark for 12 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 3
+Save before quitting? (y/n): y
+Voyage saved to noahs_ark_save.txt.
+Goodbye!
+
+########################################################################
+# Program closed and relaunched
+########################################################################
+=== The Noah's Ark Inventory Application ===
+Keep every species able to breed for 36 months. The ark holds at most 50 animals.
+Continue your saved voyage (month 12)? (y/n): y
+
+Animals: 21/50, 0 sick | Food: 766, 82 eaten a month on full rations | Medicine: 4
+You have been on the ark for 12 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 2
+Animal #1: I am a female cat, 12 months old
+Animal #2: I am a male cat, 12 months old
+Animal #3: I am a female cat, 0 months old
+Animal #4: I am a female dog, 12 months old
+Animal #5: I am a male dog, 12 months old
+Animal #6: I am a female dog, 0 months old
+Animal #7: I am a female goldfish, 12 months old
+Animal #8: I am a male goldfish, 12 months old
+Animal #9: I am a female goldfish, 6 months old
+Animal #10: I am a female goldfish, 0 months old
+Animal #11: I am a male goldfish, 0 months old
+Animal #12: I am a female shark, 12 months old
+Animal #13: I am a male shark, 12 months old
+Animal #14: I am a male shark, 6 months old
+Animal #15: I am a female shark, 0 months old
+Animal #16: I am a female eagle, 12 months old
+Animal #17: I am a male eagle, 12 months old
+Animal #18: I am a male eagle, 3 months old
+Animal #19: I am a female parakeet, 12 months old
+Animal #20: I am a male parakeet, 12 months old
+Animal #21: I am a male parakeet, 3 months old
+21 animals aboard. Females/males: cat 2/1, dog 2/1, goldfish 3/2, shark 2/2, eagle 1/2, parakeet 1/2
+
+Animals: 21/50, 0 sick | Food: 766, 82 eaten a month on full rations | Medicine: 4
+You have been on the ark for 12 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 13 ---
+Calm seas: the crew caught 20 extra food.
+Food: 100 gathered, 82 eaten, 804 left.
+Fell ill: female cat.
+
+Animals: 21/50, 1 sick | Food: 804, 82 eaten a month on full rations | Medicine: 4
+You have been on the ark for 13 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 4
+Animal #1: I am a female cat, 13 months old
+Medicine left: 4
+Animal # to treat (0 to cancel): 1
+The female cat is cured.
+
+Animals: 21/50, 0 sick | Food: 804, 82 eaten a month on full rations | Medicine: 3
+You have been on the ark for 13 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 14 ---
+Food: 79 gathered, 82 eaten, 801 left.
+
+Animals: 21/50, 0 sick | Food: 801, 82 eaten a month on full rations | Medicine: 3
+You have been on the ark for 14 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 15 ---
+Food: 102 gathered, 82 eaten, 821 left.
+
+Animals: 21/50, 0 sick | Food: 821, 82 eaten a month on full rations | Medicine: 3
+You have been on the ark for 15 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 16 ---
+Food: 99 gathered, 82 eaten, 838 left.
+
+Animals: 21/50, 0 sick | Food: 838, 82 eaten a month on full rations | Medicine: 3
+You have been on the ark for 16 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 17 ---
+Food: 105 gathered, 82 eaten, 861 left.
+
+Animals: 21/50, 0 sick | Food: 861, 82 eaten a month on full rations | Medicine: 3
+You have been on the ark for 17 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 18 ---
+Calm seas: the crew caught 47 extra food.
+Food: 90 gathered, 82 eaten, 916 left.
+Born: female goldfish, female goldfish, female shark, male eagle, female parakeet, male shark, male goldfish.
+
+Animals: 28/50, 0 sick | Food: 916, 106 eaten a month on full rations | Medicine: 3
+You have been on the ark for 18 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 19 ---
+Calm seas: the crew caught 36 extra food.
+Food: 86 gathered, 106 eaten, 932 left.
+
+Animals: 28/50, 0 sick | Food: 932, 106 eaten a month on full rations | Medicine: 3
+You have been on the ark for 19 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 20 ---
+Food: 97 gathered, 106 eaten, 923 left.
+Fell ill: male eagle.
+
+Animals: 28/50, 1 sick | Food: 923, 106 eaten a month on full rations | Medicine: 3
+You have been on the ark for 20 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 4
+Animal #24: I am a male eagle, 2 months old
+Medicine left: 3
+Animal # to treat (0 to cancel): 24
+The male eagle is cured.
+
+Animals: 28/50, 0 sick | Food: 923, 106 eaten a month on full rations | Medicine: 2
+You have been on the ark for 20 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 21 ---
+Food: 95 gathered, 106 eaten, 912 left.
+Fell ill: female parakeet.
+
+Animals: 28/50, 1 sick | Food: 912, 106 eaten a month on full rations | Medicine: 2
+You have been on the ark for 21 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 4
+Animal #25: I am a female parakeet, 21 months old
+Medicine left: 2
+Animal # to treat (0 to cancel): 25
+The female parakeet is cured.
+
+Animals: 28/50, 0 sick | Food: 912, 106 eaten a month on full rations | Medicine: 1
+You have been on the ark for 21 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 22 ---
+Food: 72 gathered, 106 eaten, 878 left.
+Fell ill: female goldfish.
+
+Animals: 28/50, 1 sick | Food: 878, 106 eaten a month on full rations | Medicine: 1
+You have been on the ark for 22 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 4
+Animal #7: I am a female goldfish, 22 months old
+Medicine left: 1
+Animal # to treat (0 to cancel): 7
+The female goldfish is cured.
+
+Animals: 28/50, 0 sick | Food: 878, 106 eaten a month on full rations | Medicine: 0
+You have been on the ark for 22 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 23 ---
+Healing herbs found: +1 medicine.
+Food: 98 gathered, 106 eaten, 870 left.
+Fell ill: male eagle.
+
+Animals: 28/50, 1 sick | Food: 870, 106 eaten a month on full rations | Medicine: 1
+You have been on the ark for 23 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 4
+Animal #23: I am a male eagle, 14 months old
+Medicine left: 1
+Animal # to treat (0 to cancel): 23
+The male eagle is cured.
+
+Animals: 28/50, 0 sick | Food: 870, 106 eaten a month on full rations | Medicine: 0
+You have been on the ark for 23 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 24 ---
+Calm seas: the crew caught 20 extra food.
+Food: 85 gathered, 106 eaten, 869 left.
+Born: male dog, male goldfish, female cat, female goldfish, male shark, female goldfish, female goldfish, male dog, female goldfish, male cat, female shark, male shark.
+
+Animals: 40/50, 0 sick | Food: 869, 154 eaten a month on full rations | Medicine: 0
+You have been on the ark for 24 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 25 ---
+Food: 105 gathered, 154 eaten, 820 left.
+
+Animals: 40/50, 0 sick | Food: 820, 154 eaten a month on full rations | Medicine: 0
+You have been on the ark for 25 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 26 ---
+Food: 95 gathered, 154 eaten, 761 left.
+
+Animals: 40/50, 0 sick | Food: 761, 154 eaten a month on full rations | Medicine: 0
+You have been on the ark for 26 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 27 ---
+Food: 66 gathered, 154 eaten, 673 left.
+Fell ill: female dog.
+Born: male parakeet, female parakeet, male eagle.
+
+Animals: 43/50, 1 sick | Food: 673, 162 eaten a month on full rations | Medicine: 0
+You have been on the ark for 27 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 28 ---
+Food: 74 gathered, 162 eaten, 585 left.
+Fell ill: male dog.
+Recovered: female dog.
+
+Animals: 43/50, 1 sick | Food: 585, 162 eaten a month on full rations | Medicine: 0
+You have been on the ark for 28 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 29 ---
+Food: 91 gathered, 162 eaten, 514 left.
+Recovered: male dog.
+
+Animals: 43/50, 0 sick | Food: 514, 162 eaten a month on full rations | Medicine: 0
+You have been on the ark for 29 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 30 ---
+Food: 93 gathered, 162 eaten, 445 left.
+Fell ill: male parakeet.
+Born: female goldfish, female shark, male shark, female goldfish, female goldfish, female goldfish, male goldfish.
+The ark is full: 6 more could not be born.
+
+Animals: 50/50, 1 sick | Food: 445, 184 eaten a month on full rations | Medicine: 0
+You have been on the ark for 30 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 5
+Animal #11: I am a female goldfish, 30 months old
+Animal #12: I am a male goldfish, 30 months old
+Animal #13: I am a female goldfish, 24 months old
+Animal #14: I am a female goldfish, 18 months old
+Animal #15: I am a male goldfish, 18 months old
+Animal #16: I am a female goldfish, 12 months old
+Animal #17: I am a female goldfish, 12 months old
+Animal #18: I am a male goldfish, 12 months old
+Animal #19: I am a male goldfish, 6 months old
+Animal #20: I am a female goldfish, 6 months old
+Animal #21: I am a female goldfish, 6 months old
+Animal #22: I am a female goldfish, 6 months old
+Animal #23: I am a female goldfish, 6 months old
+Animal #24: I am a female goldfish, 0 months old
+Animal #25: I am a female goldfish, 0 months old
+Animal #26: I am a female goldfish, 0 months old
+Animal #27: I am a female goldfish, 0 months old
+Animal #28: I am a male goldfish, 0 months old
+Animal #29: I am a female shark, 30 months old
+Animal #30: I am a male shark, 30 months old
+Animal #31: I am a male shark, 24 months old
+Animal #32: I am a female shark, 18 months old
+Animal #33: I am a female shark, 12 months old
+Animal #34: I am a male shark, 12 months old
+Animal #35: I am a male shark, 6 months old
+Animal #36: I am a female shark, 6 months old
+Animal #37: I am a male shark, 6 months old
+Animal #38: I am a female shark, 0 months old
+Animal #39: I am a male shark, 0 months old
+Animal #41: I am a male eagle, 30 months old
+Animal #42: I am a male eagle, 21 months old
+Animal #43: I am a male eagle, 12 months old
+Animal #44: I am a male eagle, 3 months old
+Animal #45: I am a female parakeet, 30 months old
+Animal #46: I am a male parakeet, 30 months old
+Animal #47: I am a male parakeet, 21 months old
+Animal #48: I am a female parakeet, 12 months old
+Animal #49: I am a male parakeet, 3 months old
+Animal #50: I am a female parakeet, 3 months old
+Animal # to release (0 to cancel): 29
+The female shark was released into the flood.
+
+Animals: 49/50, 1 sick | Food: 445, 178 eaten a month on full rations | Medicine: 0
+You have been on the ark for 30 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 31 ---
+Food: 76 gathered, 178 eaten, 343 left.
+Died: male shark (accident).
+Fell ill: female goldfish.
+Recovered: male parakeet.
+
+Animals: 48/50, 1 sick | Food: 343, 172 eaten a month on full rations | Medicine: 0
+You have been on the ark for 31 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to half rations
+7 - Save voyage
+Enter your choice: 6
+The animals are now on half rations.
+
+Animals: 48/50, 1 sick | Food: 343, 86 eaten a month on half rations | Medicine: 0
+You have been on the ark for 31 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to full rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 32 ---
+Food: 69 gathered, 86 eaten, 326 left.
+Fell ill: male dog.
+
+Animals: 48/50, 2 sick | Food: 326, 86 eaten a month on half rations | Medicine: 0
+You have been on the ark for 32 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to full rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 33 ---
+Healing herbs found: +1 medicine.
+Food: 67 gathered, 86 eaten, 307 left.
+Died: female goldfish (illness).
+Fell ill: female cat.
+
+Animals: 47/50, 2 sick | Food: 307, 85 eaten a month on half rations | Medicine: 1
+You have been on the ark for 33 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to full rations
+7 - Save voyage
+Enter your choice: 4
+Animal #4: I am a female cat, 9 months old
+Animal #9: I am a male dog, 9 months old
+Medicine left: 1
+Animal # to treat (0 to cancel): 4
+The female cat is cured.
+
+Animals: 47/50, 1 sick | Food: 307, 85 eaten a month on half rations | Medicine: 0
+You have been on the ark for 33 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to full rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 34 ---
+Healing herbs found: +1 medicine.
+Food: 96 gathered, 85 eaten, 318 left.
+Died: male dog (illness).
+Fell ill: male eagle.
+
+Animals: 46/50, 1 sick | Food: 318, 82 eaten a month on half rations | Medicine: 1
+You have been on the ark for 34 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to full rations
+7 - Save voyage
+Enter your choice: 4
+Animal #40: I am a male eagle, 7 months old
+Medicine left: 1
+Animal # to treat (0 to cancel): 40
+The male eagle is cured.
+
+Animals: 46/50, 0 sick | Food: 318, 82 eaten a month on half rations | Medicine: 0
+You have been on the ark for 34 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to full rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 35 ---
+Food: 80 gathered, 82 eaten, 316 left.
+Fell ill: female goldfish, male eagle.
+
+Animals: 46/50, 2 sick | Food: 316, 82 eaten a month on half rations | Medicine: 0
+You have been on the ark for 35 months. Would you like to:
+1 - Let another month pass
+2 - Check inventory
+3 - Quit
+4 - Treat a sick animal
+5 - Release a fish or bird
+6 - Switch to full rations
+7 - Save voyage
+Enter your choice: 1
+
+--- Month 36 ---
+Food: 89 gathered, 82 eaten, 323 left.
+Died: male eagle (illness).
+Fell ill: female goldfish, female goldfish, female goldfish, male goldfish, male eagle.
+Born: female goldfish, female goldfish, male parakeet, male goldfish, female eagle.
+The ark is full: 20 more could not be born.
+
+Final inventory:
+Animal #1: I am a female cat, 36 months old
+Animal #2: I am a male cat, 36 months old
+Animal #3: I am a female cat, 24 months old
+Animal #4: I am a female cat, 12 months old
+Animal #5: I am a male cat, 12 months old
+Animal #6: I am a female dog, 36 months old
+Animal #7: I am a male dog, 36 months old
+Animal #8: I am a female dog, 24 months old
+Animal #9: I am a male dog, 12 months old
+Animal #10: I am a female goldfish, 36 months old
+Animal #11: I am a male goldfish, 36 months old
+Animal #12: I am a female goldfish, 30 months old
+Animal #13: I am a male goldfish, 24 months old
+Animal #14: I am a female goldfish, 18 months old
+Animal #15: I am a female goldfish, 18 months old
+Animal #16: I am a male goldfish, 18 months old
+Animal #17: I am a male goldfish, 12 months old
+Animal #18: I am a female goldfish, 12 months old
+Animal #19: I am a female goldfish, 12 months old
+Animal #20: I am a female goldfish, 12 months old
+Animal #21: I am a female goldfish, 12 months old
+Animal #22: I am a female goldfish, 6 months old
+Animal #23: I am a female goldfish, 6 months old
+Animal #24: I am a female goldfish, 6 months old
+Animal #25: I am a female goldfish, 6 months old
+Animal #26: I am a male goldfish, 6 months old
+Animal #27: I am a female goldfish, 0 months old
+Animal #28: I am a female goldfish, 0 months old
+Animal #29: I am a male goldfish, 0 months old
+Animal #30: I am a male shark, 36 months old
+Animal #31: I am a female shark, 24 months old
+Animal #32: I am a female shark, 18 months old
+Animal #33: I am a male shark, 18 months old
+Animal #34: I am a male shark, 12 months old
+Animal #35: I am a female shark, 12 months old
+Animal #36: I am a male shark, 12 months old
+Animal #37: I am a female shark, 6 months old
+Animal #38: I am a male shark, 6 months old
+Animal #39: I am a female eagle, 36 months old
+Animal #40: I am a male eagle, 36 months old
+Animal #41: I am a male eagle, 18 months old
+Animal #42: I am a male eagle, 9 months old
+Animal #43: I am a female eagle, 0 months old
+Animal #44: I am a female parakeet, 36 months old
+Animal #45: I am a male parakeet, 36 months old
+Animal #46: I am a male parakeet, 27 months old
+Animal #47: I am a female parakeet, 18 months old
+Animal #48: I am a male parakeet, 9 months old
+Animal #49: I am a female parakeet, 9 months old
+Animal #50: I am a male parakeet, 0 months old
+50 animals aboard. Females/males: cat 3/2, dog 2/2, goldfish 14/6, shark 4/5, eagle 2/3, parakeet 3/4
+The waters have receded after 36 months. Every species survived. You win!
+Born: 43 | Died: 4 | Released: 1 | Score: 3320
+
+Start another voyage? (y/n): n
+Goodbye!

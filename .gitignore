@@ -1,0 +1,17 @@
+# Build output
+build/
+*.o
+*.obj
+*.exe
+*.pdb
+/noahs_ark
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+
+# Save file the game writes
+noahs_ark_save.txt
