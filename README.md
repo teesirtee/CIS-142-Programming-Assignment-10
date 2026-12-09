@@ -1,12 +1,12 @@
 # The Noah's Ark Inventory Application
 
-- **Course:** CIS142 Introduction to C++, Fall 2026, Program #10 (10B Update)
+- **Course:** CIS142 Introduction to C++, Fall 2026, Program #10 10B Update
 - **Author:** Tee Soe
 - **Due Date:** 12/11/2026
 - **Goal:** Keep at least one male and one female of all 6 species alive for 36 months without going over 50 animals.
 - **Sample Output:** [SAMPLE_RUN.txt](SAMPLE_RUN.txt)
 
-## Download and Run (Recommended)
+## Download and Run 
 
 - **Windows executable:** Download `NoahsArk-Windows.zip` from the [Latest Release](https://github.com/teesirtee/CIS-142-Programming-Assignment-10/releases/latest).
 - Extract the zip and run `noahs_ark.exe` directly. No compiler or setup is necessary.
